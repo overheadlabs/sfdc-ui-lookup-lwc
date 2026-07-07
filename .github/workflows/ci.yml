@@ -10,7 +10,7 @@ on:
 # Jobs to be executed
 jobs:
     formatting-and-lwc-tests:
-        runs-on: ubuntu-latest
+        runs-on: self-hosted
         steps:
             # Checkout the code in the pull request
             - name: 'Checkout source code'
@@ -51,7 +51,7 @@ jobs:
                   flags: LWC
 
     scratch-org-tests:
-        runs-on: ubuntu-latest
+        runs-on: self-hosted
         needs: formatting-and-lwc-tests
         steps:
             # Install Salesforce CLI
